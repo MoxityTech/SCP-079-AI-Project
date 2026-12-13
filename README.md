@@ -43,3 +43,6 @@ This keeps the files 079 wrote and its memory in ~/.local/share/scp079.
 Credit and license
 
 Based on SCP-079 by an unknown author, from the SCP Wiki. This adaptation is released under CC BY-SA 3.0.
+
+
+(EDIT this is still a work in progress of course now I've been working this for a while like it to be a sentient AI project) 
